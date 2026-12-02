@@ -28,9 +28,11 @@ This machine is an **AMD RX 6600, 8 GB, RDNA2 (gfx1032), Windows**, with CPU-onl
 
 | # | Experiment | Question | Status |
 | --- | --- | --- | --- |
-| 01 | [`01-first-steer`](experiments/01-first-steer/) | What did the video's method actually do, and can we reproduce it here? | planned |
+| 01 | [`01-first-steer`](experiments/01-first-steer/) | What did the video's method actually do, and can we reproduce it on this machine? | researched — method verified from transcript; reproduction ruled out on this hardware (CPU-only, 8 GB RX 6600; see docs/NEURON-STEERING-RESEARCH.md Part 2) |
+| 02 | `planned` | Reproduce the video's steer (Qwen3-4B, layer 14 neuron 5080, control vector) on CUDA hardware; run CAA/ActAdd contrast-pair extraction | planned — blocked until a CUDA-capable machine is available (RTX 3060 12 GB / 4060 Ti 16 GB or Colab T4 minimum) |
 
 ## References
 
 - Source video: `https://youtu.be/zupK-baYhXQ` — *How to Edit an AI's Brain (Neuron Steering for Beginners)*, Red Stapler
-- Transcript: kept with experiment 01
+- Transcript: kept with experiment 01 (`experiments/01-first-steer/source-transcript.vtt`)
+- Research: `docs/NEURON-STEERING-RESEARCH.md` — verified method, field evidence (ActAdd, CAA, RepE, SAE feature steering, refusal-direction ablation), RX 6600 verdict, Overbook relevance verdict
