@@ -1,0 +1,31 @@
+# ignore generated and heavy artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# model weights and caches — never commit
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+models/
+.cache/
+huggingface/
+
+# experiment output that can be regenerated
+results/*.npz
+results/*.pkl
+logs/
+
+# editor and OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.zed/
+.commandcode/
+.opencode/
